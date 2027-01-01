@@ -93,7 +93,7 @@ details{margin-top:10px}summary{cursor:pointer;font-weight:600;color:var(--blue)
 const $=i=>document.getElementById(i),L='ABCDEFGH';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const P=a=>(a||[]).map(x=>'<p>'+x+'</p>').join('');
-const VE={mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',but:'<path d="M4 20l1-4L16 5l3 3L8 19z"/>',phat:'<path d="M7 4.500v15l12-7.500z" fill="currentColor"/>',dung:'<path d="M8 5v14M16 5v14" stroke-width="3.500"/>',thu:'<path d="M4 13h4l2 3h4l2-3h4"/><path d="M5 5h14l2 8v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-5z"/>',sach:'<path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"/>',nguoi:'<circle cx="9" cy="8" r="3.5"/><path d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.400c2.200.8 3.500 2.700 3.500 5.600"/>',hop:'<path d="M3 7a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',o:'<rect x="4" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.500"/>',gio:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/>',gui:'<path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/>',giay:'<path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',cong:'<path d="M12 5v14M5 12h14"/>',len:'<path d="M12 16V4M7 9l5-5 5 5M4 20h16"/>',xuong:'<path d="M12 4v12M7 11l5 5 5-5M4 20h16"/>',mat:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',lai:'<path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/>',loa:'<path d="M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 0 1 0 6"/>',khoa:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',cup:'<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 20h8"/>'};
+const VE={mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',but:'<path d="M4 20l1-4L16 5l3 3L8 19z"/>',phat:'<path d="M7 4.500v15l12-7.500z" fill="currentColor"/>',dung:'<path d="M8 5v14M16 5v14" stroke-width="3.500"/>',thu:'<path d="M4 13h4l2 3h4l2-3h4"/><path d="M5 5h14l2 8v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-5z"/>',sach:'<path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"/>',nguoi:'<circle cx="9" cy="8" r="3.5"/><path d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.400c2.200.8 3.500 2.700 3.500 5.600"/>',hop:'<path d="M3 7a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',o:'<rect x="4" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.500"/>',gio:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/>',gui:'<path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/>',giay:'<path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',cong:'<path d="M12 5v14M5 12h14"/>',len:'<path d="M12 16V4M7 9l5-5 5 5M4 20h16"/>',xuong:'<path d="M12 4v12M7 11l5 5 5-5M4 20h16"/>',mat:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',lai:'<path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/>',loa:'<path d="M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 0 1 0 6"/>',khoa:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',the:'<rect x="3" y="8" width="14" height="11" rx="2"/><path d="M7 5h12a2 2 0 0 1 2 2v8"/>',cup:'<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 20h8"/>'};
 const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${VE[n]}</svg>`;
 const TEN_WEB=typeof TEN_TRANG=='string'?TEN_TRANG.replace(' cô ',' Cô '):'Tiếng Anh Cô Quỳnh Nga VinhUni';
 const HIEU='<i>QN</i><b>'+TEN_WEB.replace(/(Cô .+)$/,'<span>$1</span>')+'</b>';
@@ -174,13 +174,33 @@ function xuatExcel(tep,cac){
  f['xl/_rels/workbook.xml.rels']=H+`<Relationships xmlns="${N}package/2006/relationships">${cac.map((_,i)=>`<Relationship Id="r${i+1}" Type="${N}officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('')}<Relationship Id="rs" Type="${N}officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`;
  f['xl/styles.xml']=H+`<styleSheet xmlns="${N}spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF17264A"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="2"><xf xfId="0"/><xf xfId="0" fontId="1" fillId="2" applyFont="1" applyFill="1"/></cellXfs></styleSheet>`;
  cac.forEach((c,i)=>{f[`xl/worksheets/sheet${i+1}.xml`]=H+`<worksheet xmlns="${N}spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${c.rong.map((w,j)=>`<col min="${j+1}" max="${j+1}" width="${w}" customWidth="1"/>`).join('')}</cols><sheetData>${c.dong.map((d,r)=>`<row r="${r+1}">${d.map((v,j)=>typeof v=='number'&&isFinite(v)?`<c r="${cot(j)}${r+1}"${r?'':' s="1"'}><v>${v}</v></c>`:`<c r="${cot(j)}${r+1}" t="inlineStr"${r?'':' s="1"'}><is><t xml:space="preserve">${x(v)}</t></is></c>`).join('')}</row>`).join('')}</sheetData></worksheet>`});
+ nenTep(tep.replace(/[\\\/:*?"<>|]/g,' ')+'.xlsx',f,'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')}
+function nenTep(tep,f,kieu){
  const T=new TextEncoder,crcT=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^n>>>1:n>>>1;return n>>>0}),crc=b=>{let c=-1;for(const v of b)c=crcT[(c^v)&255]^c>>>8;return(c^-1)>>>0};
  const ra=[],muc=[];let vt=0;const u=(...a)=>{const b=[];for(const[v,n]of a)for(let i=0;i<n;i++)b.push(v>>>8*i&255);return new Uint8Array(b)};
  for(const k in f){const n=T.encode(k),d=T.encode(f[k]),c=crc(d),h=[[20,2],[0x800,2],[0,2],[0,2],[0x21,2],[c,4],[d.length,4],[d.length,4],[n.length,2],[0,2]];ra.push(u([0x04034b50,4],...h),n,d);muc.push(u([0x02014b50,4],[20,2],...h,[0,2],[0,2],[0,2],[0,4],[vt,4]),n);vt+=30+n.length+d.length}
  const dm=muc.reduce((s,b)=>s+b.length,0),sl=Object.keys(f).length,a=document.createElement('a');
- a.href=URL.createObjectURL(new Blob([...ra,...muc,u([0x06054b50,4],[0,2],[0,2],[sl,2],[sl,2],[dm,4],[vt,4],[0,2])],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));
- a.download=tep.replace(/[\\\/:*?"<>|]/g,' ')+'.xlsx';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)}
+ a.href=URL.createObjectURL(new Blob([...ra,...muc,u([0x06054b50,4],[0,2],[0,2],[sl,2],[sl,2],[dm,4],[vt,4],[0,2])],{type:kieu}));
+ a.download=tep;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)}
 
+// Trang nhỏ mang tên đề để Zalo, Facebook hiện đúng tên khi gửi link
+function trangTen(ten,mota,dich){const t=esc(ten),m=esc(mota);return `<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${t}</title>
+<meta name="description" content="${m}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${esc(TEN_WEB)}">
+<meta property="og:title" content="${t}">
+<meta property="og:description" content="${m}">
+<meta property="og:image" content="${new URL('anh-chia-se.png',location.href).href}">
+<script>location.replace('${dich}'+location.search+location.hash)</scr`+`ipt>
+</head>
+<body style="font:16px/1.6 system-ui,sans-serif;padding:24px"><p>Đang mở: ${t}</p></body>
+</html>
+`}
 // ===== Trình phát bài nghe: dừng, tua, đổi tốc độ. nghe = các tệp cách nhau bằng dấu ; =====
 const dsNghe=s=>String(s||'').split(/[;\n]/).map(x=>x.trim()).filter(Boolean),srcNghe=x=>/^(https?|blob):/.test(x)?x:x.split('/').map(encodeURIComponent).join('/');
 const phutGiay=s=>isFinite(s)?(s/60|0)+':'+String(s%60|0).padStart(2,'0'):'--:--';
